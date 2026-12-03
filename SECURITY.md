@@ -60,6 +60,13 @@ Prior to the public disclosure, the vulnerability may be shared with:
 - Reporter(s) of identical or very similar vulnerabilities
 - Additional contributors or experts who can provide context, at the discretion
   of the Committers
+- AI services, at the discretion of the user
+  (see the [`unpublished-security-reports`](./.agents/skills/unpublished-security-reports/SKILL.md)
+  skill for AI agents).
+  To reduce the risk of the reports being leaked (e.g., via web searches) and
+  of the agents being manipulated by text written in the reports, consider
+  disabling the agents' built-in tools for web access, command execution, and
+  other actions that could leak the reports or affect your environment.
 - Members of the containerd disclosure distribution list
 
 ## Supported Versions
