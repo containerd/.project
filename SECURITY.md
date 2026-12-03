@@ -60,6 +60,7 @@ Prior to the public disclosure, the vulnerability may be shared with:
 - Reporter(s) of identical or very similar vulnerabilities
 - Additional contributors or experts who can provide context, at the discretion
   of the Committers
+- AI services, at the discretion of the user
 - Members of the containerd disclosure distribution list
 
 ## Supported Versions
